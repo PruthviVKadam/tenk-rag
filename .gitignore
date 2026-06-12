@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Rebuilt by ingest.py (never committed)
+chroma/
+filings/
+_edgar_test/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

@@ -1,0 +1,15 @@
+{"question": "What are the most significant risk factors for the business?", "ticker": "AAPL", "expected_items": ["1A"]}
+{"question": "What principal risks could materially affect the company?", "ticker": "MSFT", "expected_items": ["1A"]}
+{"question": "What are the key risk factors the firm faces?", "ticker": "JPM", "expected_items": ["1A"]}
+{"question": "How does the company approach cybersecurity risk management and governance?", "ticker": "AAPL", "expected_items": ["1C"]}
+{"question": "What is the company's cybersecurity strategy and oversight?", "ticker": "MSFT", "expected_items": ["1C"]}
+{"question": "Describe the firm's cybersecurity risk management processes.", "ticker": "JPM", "expected_items": ["1C"]}
+{"question": "What does management discuss about results of operations and financial condition?", "ticker": "AAPL", "expected_items": ["7"]}
+{"question": "What were the main drivers of revenue and operating margin changes?", "ticker": "MSFT", "expected_items": ["7"]}
+{"question": "How did revenue and net income change compared with the prior year?", "ticker": "JPM", "expected_items": ["7"]}
+{"question": "What material legal proceedings is the company involved in?", "ticker": "AAPL", "expected_items": ["3"]}
+{"question": "Are there any significant legal proceedings disclosed?", "ticker": "JPM", "expected_items": ["3"]}
+{"question": "What is the company's business and what are its main products?", "ticker": "AAPL", "expected_items": ["1"]}
+{"question": "What products, services, and segments does the company operate?", "ticker": "MSFT", "expected_items": ["1"]}
+{"question": "What is the company's exposure to interest rate and currency risk?", "ticker": "AAPL", "expected_items": ["7A"]}
+{"question": "How is the firm exposed to market risk?", "ticker": "JPM", "expected_items": ["7A", "1A"]}
