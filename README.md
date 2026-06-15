@@ -1,3 +1,14 @@
+---
+title: 10-K RAG Analyst
+emoji: 📑
+colorFrom: green
+colorTo: gray
+sdk: gradio
+sdk_version: 6.18.0
+app_file: app.py
+pinned: false
+---
+
 # 📑 10-K RAG Analyst
 
 Ask natural-language questions over real **SEC 10-K filings** and get answers that are
