@@ -30,6 +30,18 @@ Ask natural-language questions over real **SEC 10-K filings** and get answers th
 - **Result:** A usable RAG app where every answer shows its sources — and an eval tab that
   reports real numbers instead of vibes.
 
+## Insights
+
+- **Retrieval is the ceiling, not generation.** hit_rate@5 of 80% means **1 in 5 questions never even
+  surfaces the right section** — no LLM can answer those correctly. Measuring retrieval (most demos
+  don't) is what tells you where the system actually breaks.
+- **Chunking strategy is domain-specific.** Item-level chunking works well for tech filings, but the
+  misses cluster on **JPM** (a bank's content lives in Item 1A / financial-statement notes, not the
+  narrow narrative Item) — one chunking scheme doesn't fit every corpus.
+- **A grounded, cited, key-free fallback beats a flaky LLM.** Returning the retrieved passage with its
+  Item citation is correct-by-construction; the LLM only *rephrases* it. Citations make even wrong
+  answers auditable.
+
 ## Retrieval evaluation (copied from `eval/results.md`)
 
 15 labeled questions across AAPL / MSFT / JPM, k = 5, embeddings all-MiniLM-L6-v2 (ONNX):
