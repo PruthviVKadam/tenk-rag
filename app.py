@@ -75,9 +75,22 @@ EXAMPLES = [
 ]
 
 
+THEME = gr.themes.Soft(
+    primary_hue="amber",
+    secondary_hue="amber",
+    neutral_hue="slate",
+    font=[gr.themes.GoogleFont("Space Grotesk"), "system-ui", "sans-serif"],
+)
+CSS = """
+footer {display: none !important;}
+.gradio-container {max-width: 1080px !important; margin: 0 auto !important;}
+h1, h2, h3 {letter-spacing: -0.02em;}
+"""
+
+
 def build_demo() -> gr.Blocks:
     tickers = config.TICKERS
-    with gr.Blocks(title="10-K RAG Analyst") as demo:
+    with gr.Blocks(title="10-K RAG Analyst", theme=THEME, css=CSS) as demo:
         gr.Markdown(
             "# 📑 10-K RAG Analyst\n"
             "Ask questions over real SEC 10-K filings. Answers are grounded in retrieved "
@@ -109,5 +122,4 @@ if __name__ == "__main__":
     demo.launch(
         server_name="0.0.0.0",
         server_port=int(os.getenv("PORT", "7860")),
-        theme=gr.themes.Soft(),
     )
